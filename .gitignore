@@ -1,0 +1,5 @@
+app/config.php
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+.DS_Store
